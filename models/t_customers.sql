@@ -1,0 +1,1 @@
+select customer_id, concat(last_name,'',first_name) as customer_name from dev_db.bronze.customers
